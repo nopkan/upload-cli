@@ -1,0 +1,7 @@
+.env
+__pycache__/
+*.pyc
+actracia-website/
+youtube/client_secrets.json
+.DS_Store
+tiktok_api.ipynb
